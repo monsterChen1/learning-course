@@ -30,13 +30,5 @@ const text = ref('Monster')
     <!-- 事件修饰符 -->
     <!-- 阻止事件冒泡 -->
     <button @click.stop="handlerClick(2, $event)">点击</button>
-
-    <!-- 表单输入 -->
-    <input type="text" :value="text" @input="event => {
-      console.log(event.target.value)
-      text = event.target.value
-    }">
-    <!-- v-model -->
-    <input type="text" v-model="text">
   </div>
 </template>
