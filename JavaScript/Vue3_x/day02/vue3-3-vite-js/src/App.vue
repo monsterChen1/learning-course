@@ -19,6 +19,8 @@ const url = "https://www.xdclass.net";
     <div v-bind:id="id">1</div>
     <!-- 属性绑定 简写 -->
     <div :id="id">2</div>
+    <!-- 属性绑定 同名简写 -->
+    <div :id></div>
     <button :disabled="isDisabled">禁用按钮</button><br>
     <a :href="url" target="_blank">小滴课堂</a>
   </div>
